@@ -1,47 +1,76 @@
-# clinical-study-SQL-DB
-This project contains a sample Clinical Study relational database designed using SQL. It simulates real-world clinical trial data such as subjects, adverse events, visits, and treatments. The project is intended for beginners learning SQL in Clinical Data Management (CDM).
-# Clinical Study SQL Database
+# Clinical Study SQL Database & Data Analysis Project
 
-## 📌 Overview
-This project demonstrates a simplified Clinical Study database using SQL.
-It is designed for beginners who want to understand how clinical trial data
-is structured and managed in Clinical Data Management (CDM).
+## Project Overview
+This project demonstrates the design and implementation of a Clinical Study Database using SQL, simulating real-world Clinical Data Management (CDM) workflows. It focuses on structured data storage, data integrity, and analytical querying of clinical trial data such as patient demographics, visits, and adverse events.
 
-## 🎯 Objectives
-- Understand clinical study database design
-- Practice SQL table creation and relationships
-- Learn primary keys and foreign keys
-- Simulate real clinical trial data
+## Objectives
+- Design a relational database for clinical trial data
+- Maintain data integrity using primary and foreign keys
+- Perform data analysis using SQL queries
+- Simulate real-world CDM scenarios for interview readiness
 
-## 🗂 Database Structure
-The database includes the following tables:
-- Subjects
-- Adverse_Events
-- Visits
-- Treatments
+## Database Schema
+The database consists of the following tables:
 
-## 🔑 Key Concepts Used
-- Primary Keys
-- Foreign Keys
-- One-to-Many relationships
-- Basic SQL constraints
+- *Study*: Study ID, title, phase, therapeutic area
+- *Site*: Site details and study mapping
+- *investigator*: inestigator details and speciality
+- *Patient*: Demographics and enrollment data
+- *Visit*: Visit schedule and types
+- *Adverse Events*: Event details, severity, outcome
+- *Lab Results* (optional): Test values and reference ranges
 
-## 🛠 Tools Used
-- SQL (MySQL / PostgreSQL compatible)
+## Key Features
+- Relational database design with normalized tables
+- Implementation of primary and foreign key constraints
+- Data validation and integrity checks
+- Real-time clinical data simulation
+
+## SQL Concepts Used
+- Joins (INNER JOIN, LEFT JOIN)
+- Aggregations (COUNT, AVG, SUM)
+- Filtering (WHERE, HAVING)
+- Subqueries
+
+## Sample Analysis Performed
+- Number of patients per study and site
+- Distribution of adverse events by severity
+- Patient visit frequency analysis
+- Identification of serious adverse events (SAEs)
+- Lab value comparison with normal ranges
+
+## Tools & Technologies
+- SQL (MySQL)
+- Microsoft Excel
 - GitHub for version control
 
-## 📚 Use Case
-This project is useful for:
-- Clinical Data Management (CDM) beginners
-- Pharmacy and life science students
-- SQL practice for interviews
+## Project Structure
+- Clinical Study Database Schema – Table creation scripts
+- Insert_Data.sql – Sample data insertion
+- Advanced Queries – Analytical SQL queries
+- README.md – Project documentation
 
-## 🚀 Future Enhancements
-- Add lab data tables
-- Add SQL queries for analysis
-- Add ER diagram
+## Real-World Relevance
+This project aligns with Clinical Data Management activities such as:
+- Data collection and validation
+- Adverse event tracking
+- Clinical database structuring
+- Query generation and data review
 
-## 👩‍🎓 Author
-Vijaya Lakshmi  
-M.Pharmacy Graduate | Aspiring Clinical Data Management Professional
+## Skills Demonstrated
+- Clinical Data Management fundamentals
+- SQL for healthcare data analysis
+- Data integrity and validation
+- Analytical thinking and reporting
 
+## Future Enhancements
+- Integration with visualization tools (Power BI / Tableau)
+- Implementation of data cleaning pipelines
+- Advanced statistical analysis
+
+## About Me
+M.Pharm (Pharmaceutics) graduate with hands-on training in Regulatory Affairs and strong interest in Clinical Data Management and Pharmacovigilance. Skilled in SQL, clinical data handling, and regulatory documentation.
+
+## Contact
+LinkedIn: vijayalakshmi.ketha
+Email: vijayalakshmi.ketha11@gmail.com
